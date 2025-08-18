@@ -1,0 +1,18 @@
+ProofofOwnershipNodes/
+│
+├─ README.md
+├─ .gitignore
+├─ package.json
+├─ src/
+│   ├─ index.js
+│   ├─ App.js
+│   ├─ components/
+│   │   └─ NodeCard.js
+│   └─ utils/
+│       └─ contracts.js
+├─ contracts/
+│   └─ ProofOfOwnership.sol
+├─ docs/
+│   ├─ attribution.md
+│   └─ deployment.md
+└─ .env.example
